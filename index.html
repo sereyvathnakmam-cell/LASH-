@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lash_lashes_</title>
+    <meta name="author" content="lash lashes" />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="description"
+      content="Discover beautiful eyelash style at Lash_lashes."
+    />
+    <meta
+      name="keywords"
+      content="lash_lashes, eyelashes, false eyelashes, natural lashes, wispy lashes, eyelash shop Cambodia"
+    />
+    <!-- Social Media Preview -->
+    <meta property="og:title" content="lash_lashes | Beautiful Eyelashes" />
+    <meta
+      property="og:description"
+      content="Discover beautiful eyelash styles at lash_lashes. Find your perfect lash look."
+    />
+    <meta property="og:type" content="website" />
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="icon" href="eyelashphoto/Lashé Rose-Gold Circular Emblem.png" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <img
+            src="./eyelashphoto/Lashé Rose-Gold Circular Emblem.png"
+            alt="Lashé logo"
+            class="nav-logo-img"
+          />
+          LASHÈ
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#collection" class="nav-link">Eyelash Collection</a>
+          <a href="#why-us" class="nav-link">Why Choose Us</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#contact" class="nav-cta">Order Now</a>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Toggle navigation menu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-content">
+        <span class="hero-tagline"
+          ><i class="fa-solid fa-sparkles"></i> Premium Lash Showcase</span
+        >
+        <h1 class="hero-title">
+          Welcome to LASHÈ. Enhance Your Beauty, One Lash at a Time.
+        </h1>
+        <p class="hero-subtitle">
+          Discover your perfect lashes and create a beautiful look that
+          expresses your unique style.
+        </p>
+        <a href="#collection" class="btn btn-primary"
+          ><i class="fa-solid fa-eye"></i> Explore Our Collection</a
+        >
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-badge">Our Story</span>
+            <h2 class="section-title">About lash_lashes</h2>
+            <p class="about-description">
+              Welcome to <strong>lash_lashes</strong>, your destination for
+              beautiful eyelashes that enhance your natural beauty. We believe
+              every look deserves the perfect lashes, whether you prefer a soft,
+              natural appearance or a bold, glamorous style.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle"></i>
+                <span>Curated Lash Designs</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle"></i>
+                <span>Styles for Every Occasion</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle"></i>
+                <span>Personalized Beauty Showcase</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-image-container">
+            <img src="./eyelashphoto/eye-image.jpg" alt="eyelash" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eyelash Collection Section (5 Product Showcase Cards) -->
+    <section id="collection" class="collection-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Product Showcase</span>
+          <h2 class="section-title">Eyelash Collection</h2>
+          <p class="section-subtitle">
+            Browse through our ten eyelashes styles
+          </p>
+        </div>
+
+                <div class="collection-controls">
+          <div class="filter-pills" role="group" aria-label="Filter collection">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="lash">Lash Styles</button>
+            <button class="filter-pill" data-filter="tools">Tools &amp; Care</button>
+          </div>
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              id="collectionSearch"
+              placeholder="Search lash style..."
+              aria-label="Search eyelash styles"
+            />
+          </div>
+        </div>
+
+        <div class="collection-grid">
+          <!-- Product Card 1 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Foxy.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Foxy Lashes</h3>
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/caramel.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Caramel Lashes</h3>
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/sudaji.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Su Daji Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/little-fox.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Little Fox Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/new-baby.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">New Baby Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 6 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Dog.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Dog Lashes</h3>
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 7 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/sudaji-fox.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Su Daji Fox Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/3D_sweet_Mouse.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">3D Sweet Mouse Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 9 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/glamour.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Glamour Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <!-- Product Card 10 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Korean-style01.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Korean Style Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Korean-style02.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Korean Style Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Korean_style.jpg" alt="eyelash" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Korean Style Lashes</h3>
+
+              <div class="product-price">Price: 4$</div>
+              <div class="product-prices">Glue-Free.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collection" class="collection-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Product Showcase</span>
+          <h2 class="section-title">Eyelash Collection</h2>
+          <p class="section-subtitle">
+            Browse through our ten eyelashes styles
+          </p>
+        </div>
+
+        <div class="collection-grid">
+          <!-- Product Card 1 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Bone&Seal.jpg" alt="Bone&Seal" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Bone & Seal</h3>
+              <div class="product-price">Price: 1.5$</div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img
+                src="./eyelashphoto/LashRemover.jpg"
+                alt="Eye Lash Remover"
+              />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Lash Remover</h3>
+              <div class="product-price">Price: 1.5$</div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Tweezer.jpg" alt="Tweezer" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Tweezer</h3>
+
+              <div class="product-price">Price: 2$</div>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img
+                src="./eyelashphoto/EyeLash-curler.jpg"
+                alt="EyeLash Curler"
+              />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">EyeLash Curler</h3>
+
+              <div class="product-price">Price: 2$</div>
+            </div>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="./eyelashphoto/Tweezer2.jpg" alt="Pink Tweezer" />
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Pink Tweezer</h3>
+
+              <div class="product-price">Price: 0.5$</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Our Commitment</span>
+          <h2 class="section-title">Why Choose lash_lashes?</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="feature-title">Beautiful Styles</h3>
+            <p class="feature-text">
+              Discover eyelash styles for natural, everyday looks and glamorous
+              occasions.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-face-smile-beam"></i>
+            </div>
+            <h3 class="feature-title">Your Perfect Look</h3>
+            <p class="feature-text">
+              Explore different lash styles to complement your personal beauty
+              preferences.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+            <h3 class="feature-title">Friendly Service</h3>
+            <p class="feature-text">
+              Contact us directly for product information and assistance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">
+            Reach out directly through phone, Telegram, or TikTok
+          </p>
+        </div>
+
+        <div class="contact-container">
+          <div class="contact-card">
+            <h3 class="shop-name">LASHÈ</h3>
+            <div class="contact-details">
+              <div class="detail-item">
+                <i class="fa-solid fa-phone"></i>
+                <span><strong>Phone:</strong> 087229837</span>
+              </div>
+              <div class="detail-item">
+                <i class="fa-brands fa-telegram"></i>
+                <span><strong>Telegram:</strong> @Ching_Chinggg</span>
+              </div>
+              <div class="detail-item">
+                <i class="fa-brands fa-tiktok"></i>
+                <span><strong>TikTok:</strong> @lashe_lashes_</span>
+              </div>
+            </div>
+
+            <div class="contact-buttons">
+              <a href="tel:087229837" class="btn btn-contact btn-call">
+                <i class="fa-solid fa-phone-volume"></i> Call Us
+              </a>
+
+              <a
+                href="https://t.me/Ching_Chinggg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-contact btn-telegram"
+              >
+                <i class="fa-brands fa-telegram"></i> Contact on Telegram
+              </a>
+
+              <a
+                href="https://www.tiktok.com/@lashe_lashes?is_from_webapp=1&sender_device=pc"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-contact btn-tiktok"
+              >
+                <i class="fa-brands fa-tiktok"></i> Follow Us on TikTok
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">@lash_lashes</a>
+          <p>Enhance Your Beauty, One Lash at a Time.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#collection">Eyelash Collection</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p><i class="fa-solid fa-phone"></i> 087229837</p>
+          <p><i class="fa-brands fa-telegram"></i> Telegram: @Ching_Chinggg</p>
+          <p><i class="fa-brands fa-tiktok"></i> TikTok: @lashe_lashes</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 lash_lashes. All rights reserved.</p>
+      </div>
+    </footer>
+
+        <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
