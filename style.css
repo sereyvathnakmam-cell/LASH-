@@ -81,9 +81,9 @@ ul {
 }
 
 .nav-logo {
-  display: flex;              /* puts the picture and text side by side */
-  align-items: center;        /* centers them up and down */
-  gap: 10px;                  /* space between the picture and the name */
+  display: flex; /* puts the picture and text side by side */
+  align-items: center; /* centers them up and down */
+  gap: 10px; /* space between the picture and the name */
   text-decoration: none;
   font-size: 1.8rem;
   font-weight: 700;
@@ -714,7 +714,6 @@ ul {
   }
 }
 
-
 /* =========================================
    Enhanced Navigation, Controls & Back-to-Top
    ========================================= */
@@ -879,4 +878,21 @@ ul {
 .back-to-top:hover {
   background-color: var(--primary-hover);
   transform: translateY(-3px);
+}
+/* Instagram Button */
+.btn-instagram {
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+  color: #ffffff;
+}
+
+.btn-instagram:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
 }
