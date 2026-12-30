@@ -1,3 +1,4 @@
+
 /* Color Palette Variables */
 :root {
   --primary-pink: #ff6082;
@@ -81,9 +82,9 @@ ul {
 }
 
 .nav-logo {
-  display: flex; /* puts the picture and text side by side */
-  align-items: center; /* centers them up and down */
-  gap: 10px; /* space between the picture and the name */
+  display: flex;
+  align-items: center;
+  gap: 10px;
   text-decoration: none;
   font-size: 1.8rem;
   font-weight: 700;
@@ -103,6 +104,7 @@ ul {
   .nav-logo {
     font-size: 1.4rem;
   }
+
   .nav-logo-img {
     width: 36px;
     height: 36px;
@@ -174,10 +176,10 @@ ul {
 
 /* Hero Section */
 .hero-section {
-  min-height: 100vh; /* fallback for older browsers */
-  min-height: 100svh; /* full screen, correct on phones with moving address bars */
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
-  align-items: center; /* centers the content up and down */
+  align-items: center;
   justify-content: center;
   padding: clamp(100px, 14vh, 160px) 20px clamp(50px, 8vh, 100px);
   background: linear-gradient(135deg, var(--soft-pink) 0%, #fffdfe 100%);
@@ -205,7 +207,7 @@ ul {
 }
 
 .hero-title {
-  font-size: clamp(2rem, 7vw, 3.6rem); /* small on phones, big on desktop */
+  font-size: clamp(2rem, 7vw, 3.6rem);
   color: var(--text-dark);
   margin: 0 0 20px;
   line-height: 1.2;
@@ -224,8 +226,9 @@ ul {
     padding-left: 16px;
     padding-right: 16px;
   }
+
   .hero-content .btn {
-    display: block; /* full width button on phones */
+    display: block;
     width: 100%;
     max-width: 320px;
     margin: 0 auto;
@@ -240,6 +243,7 @@ ul {
     padding-bottom: 60px;
   }
 }
+
 /* Common Section Headers */
 .section-header {
   text-align: center;
@@ -424,6 +428,7 @@ ul {
   padding-top: 10px;
   border-top: 1px dashed var(--accent-pink);
 }
+
 .product-prices {
   font-weight: 600;
   color: var(--text-dark);
@@ -431,6 +436,7 @@ ul {
   padding-top: 10px;
   border-top: 1px dashed var(--accent-pink);
 }
+
 /* Why Choose Us Section */
 .why-section {
   padding: 90px 0;
@@ -652,31 +658,70 @@ ul {
   }
 }
 
-/* Tablet Viewport */
-@media (max-width: 768px) {
+/* Mobile & iPad Navigation Layout */
+@media (max-width: 1024px) {
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    order: 1;
+    margin-right: auto;
+  }
+
+  .nav-actions {
+    order: 2;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-left: auto;
+  }
+
+  .nav-cta {
+    order: 1;
+    white-space: nowrap;
+  }
+
   .hamburger {
     display: block;
+    order: 2;
+    flex-shrink: 0;
   }
 
   .nav-menu {
     position: fixed;
     top: 70px;
-    left: -100%;
-    width: 100%;
+    right: 0;
+    left: auto;
+    width: 60%;
+    max-width: 420px;
     height: calc(100vh - 70px);
+    height: calc(100dvh - 70px);
     background-color: var(--white);
     flex-direction: column;
     align-items: center;
-    padding-top: 40px;
+    justify-content: flex-start;
+    padding: 40px 24px;
     gap: 25px;
-    transition: var(--transition);
     box-shadow: var(--shadow-md);
+    transform: translateX(105%);
+    transition: transform 0.35s ease-in-out;
+    overflow-y: auto;
+    z-index: 1001;
   }
 
   .nav-menu.active {
-    left: 0;
+    right: 0;
+    left: auto;
+    transform: translateX(0);
   }
+}
 
+/* Tablet Viewport */
+@media (max-width: 768px) {
   .hero-title {
     font-size: 2.2rem;
   }
@@ -696,6 +741,23 @@ ul {
   .footer-content {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+}
+
+/* Smaller mobile navigation */
+@media (max-width: 600px) {
+  .nav-menu {
+    width: 76%;
+    max-width: 360px;
+  }
+
+  .nav-cta {
+    padding: 7px 12px;
+    font-size: 0.76rem;
+  }
+
+  .nav-actions {
+    gap: 9px;
   }
 }
 
@@ -879,6 +941,7 @@ ul {
   background-color: var(--primary-hover);
   transform: translateY(-3px);
 }
+
 /* Instagram Button */
 .btn-instagram {
   background: linear-gradient(
@@ -895,4 +958,61 @@ ul {
 .btn-instagram:hover {
   opacity: 0.9;
   transform: translateY(-2px);
+}
+
+
+/* =====================================
+   MOBILE PRODUCT SHOWCASE IMPROVEMENTS
+   ===================================== */
+
+@media (max-width: 480px) {
+
+  /* Reduce the large empty space */
+  .collection-section {
+    padding-top: 30px;
+    padding-bottom: 45px;
+  }
+
+  /* Reduce the gap below the section heading */
+  .collection-section .section-header {
+    margin-bottom: 25px;
+  }
+
+  /* Show 2 products in each row */
+  .collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  /* Make product cards fit smaller screens */
+  .product-card {
+    min-width: 0;
+  }
+
+  /* Product image */
+  .product-image-container {
+    aspect-ratio: 1 / 1;
+  }
+
+  /* Reduce product information spacing */
+  .product-info {
+    padding: 12px;
+  }
+
+  .product-title {
+    font-size: 0.9rem;
+  }
+
+  .product-price,
+  .product-prices {
+    font-size: 0.82rem;
+  }
+
+  /* Smaller product badge */
+  .product-badge {
+    top: 8px;
+    right: 8px;
+    font-size: 0.65rem;
+    padding: 4px 8px;
+  }
 }
